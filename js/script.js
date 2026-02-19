@@ -258,8 +258,19 @@ if (activationForm) {
                     // Re-run Lucide icons for the new check icon
                     if (typeof lucide !== 'undefined') lucide.createIcons();
 
+                    // Add redirect message
+                    const redirectMsg = document.createElement("p");
+                    redirectMsg.className = "text-center text-indigo-600 font-bold text-lg mt-6 animate-pulse";
+                    redirectMsg.textContent = "⏳ Te estamos redirigiendo para realizar el pago...";
+                    successDiv.appendChild(redirectMsg);
+
                     // Optional: Scroll to success message
                     successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+                    // Redirect to Stripe after 8 seconds
+                    setTimeout(() => {
+                        window.location.href = "https://buy.stripe.com/00waEW9z7cYsdvScFL43S03";
+                    }, 8000);
                 }
 
                 // Restore button state (though hidden)
