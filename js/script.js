@@ -185,7 +185,7 @@ function handleSubmit() {
     chatInput.value = "";
     sendBtn.style.display = "none";
     extraIcons.style.display = "flex";
-    igSuggestions.style.display = "none";
+    if (igSuggestions) igSuggestions.style.display = "none";
     addMessage(text, "user");
     sendToWebhook(text);
 }
