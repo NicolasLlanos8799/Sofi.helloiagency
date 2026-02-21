@@ -1,7 +1,7 @@
 // ================================
 // CONFIG
 // ================================
-const WEBHOOK_URL = "https://nicolasllanossw10.app.n8n.cloud/webhook/iagency/webchat";
+const WEBHOOK_URL = "https://n8n.srv1409578.hstgr.cloud/webhook/iagency/webchat";
 const BUSINESS_ID = "urban_style_01";
 const USER_ID = "ig_" + Math.random().toString(36).slice(2, 6);
 
